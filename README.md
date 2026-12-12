@@ -3,7 +3,7 @@
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white)
 
-Am app for browsing meal categories, viewing recipes, saving favourites, and filtering meals by dietary needs built while learning Dart & Flutter.
+An app for browsing meal categories, viewing recipes, saving favourites, and filtering meals by dietary needs built while learning Dart & Flutter.
 
 
 ## Screenshots
